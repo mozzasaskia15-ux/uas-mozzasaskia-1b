@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ORG_NAME: "Himpunan Mahasiswa Sistem Informasi STMIK Tazkia"
+        ORG_TAGLINE: "Berkarya, Berinovasi, dan Berkolaborasi untuk Masa Depan Digital"
+        ORG_MISSION: "Mengembangkan kemampuan akademik dan non-akademik mahasiswa Sistem Informasi melalui kegiatan organisasi, pelatihan, serta kolaborasi yang berdampak positif."
+        ORG_VISION: "Menjadi organisasi mahasiswa yang aktif, inovatif, profesional, dan mampu mencetak lulusan yang unggul di bidang teknologi informasi."
+        ORG_FOUNDED: "2018"
+        ORG_MEMBERS: "120+"
+        ORG_DIVISION: "6"
+        ORG_EMAIL: "hmsi@tazkia.ac.id"
+        ORG_LOCATION: "STMIK Tazkia, Bogor"
+    container_name: hmsi-web
+    ports:
+      - "8202:80"
+    restart: unless-stopped
